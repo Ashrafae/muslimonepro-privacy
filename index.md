@@ -1,4 +1,3 @@
-index.md
 # Privacy Policy for MuslimOnepro
 
 **Last Updated:** December 7, 2025
